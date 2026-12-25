@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yiqin Xu | Curious observer of mobility and digital life</title>
+<meta name="description" content="Platforms, migration and everyday digital life.">
+<!-- Trial version: asks search engines not to list the site. Delete the next line when the site is ready. -->
+<meta name="robots" content="noindex">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<link rel="preload" as="image" href="images/cabin.webp">
+<link rel="preload" as="image" href="images/mid.webp">
+</head>
+<body>
+<div class="train">
+  <div class="scene" id="scene" role="img" aria-label="View from a train seat. Outside the windows, Shanghai, Bergen, Amsterdam and New York pass by along one stretch of water. On the seat are a laptop resting on books and a suitcase with four airport tags.">
+    <div class="view">
+      <div class="track" id="far"><img src="images/far.webp" alt=""><img src="images/far.webp" alt=""></div>
+      <div class="track" id="mid"><img src="images/mid.webp" alt=""><img src="images/mid.webp" alt=""></div>
+      <div class="track" id="pole"></div>
+    </div>
+    <img class="cabin" src="images/cabin.webp" alt="">
+    <div class="straps">
+      <img src="images/strap.webp" alt="" style="left:9%">
+      <img src="images/strap.webp" alt="" style="left:18.5%">
+      <img src="images/strap.webp" alt="" style="left:28%">
+      <img src="images/strap.webp" alt="" style="left:67.5%">
+      <img src="images/strap.webp" alt="" style="left:77%">
+      <img src="images/strap.webp" alt="" style="left:86.5%">
+    </div>
+  </div>
+
+  <header class="bar">
+  <span class="name">Yiqin Xu</span>
+  <nav class="line" aria-label="Main">
+    <a href="index.html" aria-current="page">Home</a>
+    <a href="about.html">About</a>
+    <a href="work.html">Work</a>
+    <a href="life.html">Life</a>
+    <button type="button" id="language">中文</button>
+  </nav>
+  </header>
+
+  <main class="say">
+    <h1 id="line">I’m curious about how people move, and the digital lives they carry with them.</h1>
+    <p><span id="place">Now passing New York</span> <button type="button" id="toggle">Pause the train</button></p>
+  </main>
+</div>
+<script src="train.js"></script>
+</body>
+</html>
